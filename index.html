@@ -40,6 +40,8 @@
        ========================================================================== */
     * { box-sizing: border-box; }
 
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
       background: var(--bg-cream);
@@ -510,6 +512,81 @@
     <section id="videos">
       <div class="tag">Tenório e Areia Sereia</div>
       <h2>Desfrute este verdadeiro paraíso</h2>
-      <video aria-label="O Tenório visto de cima" controls playsinline preload="metadata" src="https://areiasereia.github.io/lp/tenorio.mp4#t=0.2"></video>
+      <video aria-label="O Tenório visto de cima" controls playsinline preload="metadata" src="https://areiasereia.github.io/lp/tenorio.mp4"></video>
       <a href="https://www.tiktok.com/@areia.sereia" target="_blank" rel="noopener">Mais vídeos no TikTok ↗</a>
-    </
+    </section>
+
+    <!-- Localização e horários -->
+    <section class="grid" id="visita">
+      <div>
+        <div class="tag">Como chegar</div>
+        <h2>Nos vemos<br><em>no Tenório.</em></h2>
+        <p>Av. Franklin de Tolêdo Piza, 648<br>Praia do Tenório, Ubatuba – SP</p>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Quiosque+Areia+Sereia+Praia+do+Tenorio+Ubatuba+SP">Abrir rota no Google Maps ↗</a>
+      </div>
+      <div>
+        <h3>Horários</h3>
+        <div class="row"><strong>Alta temporada</strong><span>Todos os dias, 8h às 18h</span></div>
+        <div class="row"><strong>Fora de temporada</strong><span>Quinta a terça, 9h às 17h</span></div>
+        <p>Na temporada de verão, abrimos de 20 de dezembro até o domingo após o Carnaval. Fechamos em 1º de janeiro.</p>
+        <p>Horários especiais e férias coletivas podem variar. <a href="tel:+5512997851471"><u>Confirme pelo +55 (12) 99785-1471</u></a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-row">
+      <a class="footer-brand" href="#" aria-label="Voltar ao início - Quiosque Areia Sereia">
+        <img class="footer-logo" src="https://areiasereia.github.io/lp/logo.png" alt="Quiosque Areia Sereia">
+      </a>
+
+      <!-- Redes sociais: para alterar URLs ou adicionar/remover ícones, edite apenas este bloco -->
+      <div class="social-links" aria-label="Redes sociais">
+        <a class="social-link" href="https://www.instagram.com/areia.sereia/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm4.2 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm5.25-3.35a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"/>
+          </svg>
+        </a>
+
+        <a class="social-link" href="https://www.tiktok.com/@areia.sereia" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1Z"/>
+          </svg>
+        </a>
+
+        <a class="social-link" href="https://g.page/r/CXhy1xxly5LGEBM/review" target="_blank" rel="noopener" aria-label="Avalie no Google" title="Avalie no Google">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81Z"/>
+          </svg>
+        </a>
+      </div>
+
+      <a class="back-to-top" href="#">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5512997851471"
+    target="_blank"
+    rel="noopener"
+    aria-label="Falar no WhatsApp: +55 (12) 99785-1471"
+    title="WhatsApp +55 (12) 99785-1471"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.54 1.74 6.52L3 29l6.67-1.71A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3Zm0 23.8c-2.04 0-4.04-.55-5.79-1.59l-.41-.25-3.96 1.02 1.06-3.86-.27-.43A10.74 10.74 0 0 1 5.2 16C5.2 10.05 10.05 5.2 16 5.2S26.8 10.05 26.8 16 21.95 26.8 16 26.8Zm5.92-8.05c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.52-.16-.74.16-.22.32-.85 1.06-1.04 1.28-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.91-1.79-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.22-.32.32-.54.11-.22.05-.41-.03-.57-.08-.16-.74-1.79-1.02-2.45-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.14 1.12-1.14 2.72s1.17 3.15 1.33 3.37c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.75.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/>
+    </svg>
+  </a>
+
+  <script>
+    if (new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo" }).format(new Date()) === "24/12/2026") {
+      document.querySelector("#visita h3").insertAdjacentHTML(
+        "afterend",
+        "<strong style='color:#ffcb56'>Hoje, 24/12, fechamos às 16h.</strong>"
+      );
+    }
+  </script>
+</body>
+</html>
