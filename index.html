@@ -4,12 +4,99 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quiosque Areia Sereia • Praia do Tenório, Ubatuba</title>
-  <meta name="description" content="Desde 2001, o Areia Sereia serve porções, pratos feitos e bebidas de frente para o mar.">
+  <meta name="description" content="Desde 2001, o Areia Sereia serve porções, pratos feitos e bebidas de frente para o mar na Praia do Tenório, Ubatuba - SP.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <link rel="canonical" href="https://areiasereia.github.io/lp/">
+  <link rel="alternate" hreflang="pt-BR" href="https://areiasereia.github.io/lp/">
+  <link rel="alternate" hreflang="en" href="https://areiasereia.github.io/lp/en.html">
+  <link rel="alternate" hreflang="es" href="https://areiasereia.github.io/lp/es.html">
+  <link rel="alternate" hreflang="x-default" href="https://areiasereia.github.io/lp/">
+
   <link rel="icon" type="image/png" sizes="32x32" href="https://areiasereia.github.io/lp/logo.png">
   <link rel="shortcut icon" href="https://areiasereia.github.io/lp/logo.png">
   <link rel="apple-touch-icon" href="https://areiasereia.github.io/lp/logo.png">
-  <meta property="og:image" content="https://areiasereia.github.io/lp/pf4.jpg">
+
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Quiosque Areia Sereia">
+  <meta property="og:url" content="https://areiasereia.github.io/lp/">
   <meta property="og:title" content="Areia Sereia • Praia do Tenório, Ubatuba">
+  <meta property="og:description" content="Desde 2001, o Areia Sereia serve porções, pratos feitos e bebidas de frente para o mar.">
+  <meta property="og:image" content="https://areiasereia.github.io/lp/pf4.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Areia Sereia • Praia do Tenório, Ubatuba">
+  <meta name="twitter:description" content="Desde 2001, o Areia Sereia serve porções, pratos feitos e bebidas de frente para o mar.">
+  <meta name="twitter:image" content="https://areiasereia.github.io/lp/pf4.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Quiosque Areia Sereia",
+    "description": "Desde 2001, o Areia Sereia serve porções, pratos feitos e bebidas de frente para o mar na Praia do Tenório, Ubatuba.",
+    "url": "https://areiasereia.github.io/lp/",
+    "telephone": "+55-12-99785-1471",
+    "image": [
+      "https://areiasereia.github.io/lp/capa.jpg",
+      "https://areiasereia.github.io/lp/pf4.jpg",
+      "https://areiasereia.github.io/lp/pf8.jpg",
+      "https://areiasereia.github.io/lp/logo.png"
+    ],
+    "logo": "https://areiasereia.github.io/lp/logo.png",
+    "servesCuisine": [
+      "Frutos do mar",
+      "Pratos feitos",
+      "Porções brasileiras",
+      "Pastéis"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Franklin de Tolêdo Piza, 648",
+      "addressLocality": "Ubatuba",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Quiosque+Areia+Sereia+Praia+do+Tenorio+Ubatuba+SP",
+    "sameAs": [
+      "https://www.instagram.com/areia.sereia/",
+      "https://www.tiktok.com/@areia.sereia",
+      "https://linktr.ee/areiasereia",
+      "https://g.page/r/CXhy1xxly5LGEBM/review"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00",
+        "description": "Alta temporada (todos os dias, 8h às 18h)"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Tuesday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00",
+        "description": "Fora de temporada (quinta a terça, 9h às 17h)"
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -29,6 +116,7 @@
       --section-pad-y: 6vw;
       --section-pad-x: 7vw;
       --icon-size: 22px;
+      --nav-logo-size: 56px;
       --footer-logo-size: 84px;
     }
 
@@ -54,8 +142,10 @@
 
     nav, .row, .actions { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
     nav, .row { justify-content: space-between; }
-    nav { padding-bottom: 20px; border-bottom: 1px solid #ffffff60; font-size: 15px; font-weight: bold; }
-    .brand { font: italic bold 32px Georgia; letter-spacing: -2px; margin-right: auto; }
+    nav { padding-bottom: 16px; border-bottom: 1px solid #ffffff60; font-size: 15px; font-weight: bold; }
+    .brand { display: inline-flex; align-items: center; margin-right: auto; flex-shrink: 0; }
+    .brand:hover { text-decoration: none; }
+    .brand img { width: var(--nav-logo-size); height: var(--nav-logo-size); object-fit: cover; border-radius: 14px; display: block; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
     .langs { display: flex; gap: 4px; }
     .langs a { padding: 7px; font-size: 13px; border-radius: 30px; }
     .langs [aria-current] { background: var(--accent-gold); color: var(--teal-deep); }
@@ -112,15 +202,14 @@
       h1 { font-size: clamp(41px, 12vw, 80px); }
       header article { padding: 86px 0; }
       nav { gap: 6px; }
-      .brand { font-size: 25px; }
       .langs a { padding: 6px; }
       summary { font-size: 21px; }
+      :root { --nav-logo-size: 48px; }
     }
 
     @media (max-width: 760px) {
       .grid { grid-template-columns: 1fr; gap: 36px; }
       nav { gap: 12px; font-size: 13px; }
-      .brand { font-size: 26px; }
       section { padding: 54px var(--section-pad-x); }
       header { min-height: 740px; }
       header article { padding-bottom: 90px; }
@@ -138,16 +227,18 @@
 
     @media (max-width: 380px) {
       .actions { align-items: start; flex-direction: column; }
-      :root { --footer-logo-size: 72px; }
+      :root { --nav-logo-size: 44px; --footer-logo-size: 72px; }
     }
   </style>
 </head>
 
 <body>
   <header>
-    <img class="capa" src="https://areiasereia.github.io/lp/capa.jpg" fetchpriority="high" alt="">
+    <img class="capa" src="https://areiasereia.github.io/lp/capa.jpg" fetchpriority="high" alt="Vista panorâmica da Praia do Tenório em Ubatuba com mesas na areia">
     <nav>
-      <a class="brand" href="#">Areia Sereia</a>
+      <a class="brand" href="#" aria-label="Quiosque Areia Sereia - Início">
+        <img src="https://areiasereia.github.io/lp/logo.png" alt="Quiosque Areia Sereia">
+      </a>
       <a href="#almoco">Almoço</a>
       <a href="#menu">Cardápio</a>
       <a href="#visita">Como chegar ↗</a>
@@ -176,7 +267,7 @@
 
   <main>
     <section id="almoco" class="grid">
-      <figure><img src="https://areiasereia.github.io/lp/pf4.jpg" alt="Prato feito na mesa com vista para a praia"></figure>
+      <figure><img src="https://areiasereia.github.io/lp/pf4.jpg" alt="Prato feito na mesa com vista para a praia do Tenório"></figure>
       <div>
         <div class="tag">Almoço · 11h30 às 14h30</div>
         <h2>Do mergulho<br>pro almoço.</h2>
@@ -211,7 +302,7 @@
     <section id="videos">
       <div class="tag">Tenório e Areia Sereia</div>
       <h2>Desfrute este verdadeiro paraíso</h2>
-      <video aria-label="O Tenório visto de cima" controls playsinline preload="metadata" src="https://areiasereia.github.io/lp/tenorio.mp4"></video>
+      <video aria-label="O Tenório visto de cima" controls playsinline preload="metadata" poster="https://areiasereia.github.io/lp/capa.jpg" src="https://areiasereia.github.io/lp/tenorio.mp4"></video>
       <a href="https://www.tiktok.com/@areia.sereia" target="_blank" rel="noopener">Mais vídeos no TikTok ↗</a>
     </section>
 
@@ -265,3 +356,4 @@
   </script>
 </body>
 </html>
+```[cite: 1, 5, 6]
